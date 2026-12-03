@@ -40,14 +40,13 @@
 #include "nvs_flash.h"
 #include "lwip/inet.h"
 #include "lwip/sockets.h"
+#include "wifi_credentials.h"
 
 #define MOTOR_PIN GPIO_NUM_4
 
 static const char *TAG = "fsr";
 
 /* ---------- UDP / OSC configuration ---------- */
-#define WIFI_SSID       "Hotspot Johannes"
-#define WIFI_PASSWORD   "hanneskannes"
 #define SERVER_IP       "192.168.11.45"
 #define SERVER_PORT     9999
 #define WIFI_CONNECTED_BIT BIT0
