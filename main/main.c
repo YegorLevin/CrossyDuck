@@ -47,7 +47,7 @@
 static const char *TAG = "fsr";
 
 /* ---------- UDP / OSC configuration ---------- */
-#define SERVER_IP       "192.168.11.45"
+#define SERVER_IP "172.29.81.45"
 #define SERVER_PORT     9999
 #define WIFI_CONNECTED_BIT BIT0
 #define OSC_PACKET_SIZE 24
