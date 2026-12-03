@@ -173,6 +173,8 @@ static void send_pressure(float pressure)
         ESP_LOGE(TAG, "Failed to send pressure over UDP: %s", strerror(errno));
     } else if (sent != (ssize_t)sizeof(packet)) {
         ESP_LOGE(TAG, "UDP sent an unexpected packet length: %d", (int)sent);
+    } else {
+        printf("Sent pressure over Wi-Fi: (%.1f, %.1f) g\n", pressure, pressure);
     }
 }
 
